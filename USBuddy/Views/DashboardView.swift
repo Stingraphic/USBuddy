@@ -54,28 +54,18 @@ struct DashboardView: View {
                         allFeaturesPreviewGrid
                             .padding(.top, 4)
                     }
+
+                    versionFooter
                 }
                 .padding(.horizontal, 18)
                 .padding(.top, 8)
-                .padding(.bottom, manager.isConnected ? 32 : 16)
+                .padding(.bottom, manager.isConnected ? 24 : 16)
             }
             .refreshable {
                 await manager.refreshAll()
             }
         }
         .navigationBarHidden(true)
-        .safeAreaInset(edge: .bottom) {
-            let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.3"
-            let build = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "4"
-            VStack(spacing: 3) {
-                Text("版本号：v\(version) (\(build))")
-                Text("Made with ❤️ by @Sting")
-            }
-            .font(.caption2)
-            .foregroundStyle(.tertiary)
-            .frame(maxWidth: .infinity)
-            .padding(.bottom, 22)
-        }
         .quickLookPreview($previewURL)
         .sheet(isPresented: $showDuplicateSheet) {
             DuplicateFilesSheet(manager: manager)
@@ -513,5 +503,18 @@ struct DashboardView: View {
                 }
             }
         }
+    }
+
+    private var versionFooter: some View {
+        let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.8"
+        let build = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "9"
+        return VStack(spacing: 3) {
+            Text("版本号：v\(version) (\(build))")
+            Text("Made with ❤️ by @Sting")
+        }
+        .font(.caption2)
+        .foregroundStyle(.tertiary)
+        .frame(maxWidth: .infinity)
+        .padding(.top, manager.isConnected ? 10 : 6)
     }
 }
