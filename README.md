@@ -23,6 +23,7 @@ iOS 26+ · iPadOS 26+
 
 主要解决 iPhone / Mac 向 FAT32 / exFAT U 盘写入文件后产生 `._*`、`.DS_Store` 等隐藏伴生文件导致**车载音响 / 车机无法识别或报错**的痛点，同时提供纯净写入、文件管理、重复文件查重与一键清理。
 
+\n<p align="center">\n  <img src="docs/animations/USBuddy.svg" width="100%" alt="USBuddy 动画演示" />\n</p>\n
 ## 界面预览
 
 <p align="center">

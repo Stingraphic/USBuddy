@@ -23,6 +23,7 @@ iOS 26+ · iPadOS 26+
 
 Designed to eliminate hidden macOS/iOS metadata files (`._*`, `.DS_Store`, etc.) on FAT32 / exFAT USB-C drives that often break car stereos and media players, while offering clean imports, duplicate detection, and full on-device file management.
 
+<p align="center">\n  <img src="docs/animations/USBuddy.svg" width="100%" alt="USBuddy animated demo" />\n</p>\n
 ## Screenshots
 
 <p align="center">
