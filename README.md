@@ -66,7 +66,7 @@ iOS 26+ · iPadOS 26+
 3. 连接支持 Type-C 的 iPhone / iPad 直接运行安装。
 
 ### 方式二：使用未签名包自签（Sideload）
-前往 [GitHub Releases](https://github.com/Stingraphic/USBuddy/releases) 下载最新 `USBuddy-v1.0.x-iOS-unsigned.ipa`（例如 `USBuddy-v1.0.6-iOS-unsigned.ipa`），通过 AltStore / SideStore / 个人签名工具签名安装。
+前往 [GitHub Releases](https://github.com/Stingraphic/USBuddy/releases/latest) 下载最新 `USBuddy-v1.0.x-iOS-unsigned.ipa`（例如 `USBuddy-v1.0.8-iOS-unsigned.ipa`），通过 AltStore / SideStore / 个人签名工具签名安装。
 
 > **权限说明**：由于 iOS 外接 U 盘访问依赖系统安全作用域授权（`UIDocumentPickerViewController`），自签时请确保签名所使用的 Bundle ID 与描述文件（`.mobileprovision`）及 Entitlements 完全一致，不要随意修改为与描述文件不匹配的 Bundle ID；若使用 LiveContainer 运行，请在容器设置中开启 `Fix File Picker` 与 `Use LiveContainer's Bundle ID`。
 

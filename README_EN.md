@@ -66,7 +66,7 @@ Designed to eliminate hidden macOS/iOS metadata files (`._*`, `.DS_Store`, etc.)
 3. Connect a USB-C iPhone / iPad and build & run.
 
 ### Option 2: Sideload Unsigned IPA
-Download `USBuddy-v1.0.x-iOS-unsigned.ipa` (e.g. `USBuddy-v1.0.6-iOS-unsigned.ipa`) from [GitHub Releases](https://github.com/Stingraphic/USBuddy/releases) and sign it with AltStore, SideStore, or your preferred signing tool.
+Download `USBuddy-v1.0.x-iOS-unsigned.ipa` (e.g. `USBuddy-v1.0.8-iOS-unsigned.ipa`) from [GitHub Releases](https://github.com/Stingraphic/USBuddy/releases/latest) and sign it with AltStore, SideStore, or your preferred signing tool.
 
 > **Permissions Note**: External USB drive access on iOS relies on `UIDocumentPickerViewController` security-scoped URLs. When sideloading, make sure your Bundle ID matches your `.mobileprovision` profile and entitlements. If running inside LiveContainer, enable both `Fix File Picker` and `Use LiveContainer's Bundle ID`.
 
